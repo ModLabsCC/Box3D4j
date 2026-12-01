@@ -157,7 +157,7 @@ repositories {
 }
 
 dependencies {
-    implementation("cc.modlabs:box3d4j:git-042be58-1.0.6")
+    implementation("cc.modlabs:box3d4j:git-c49bcc6-1.0.6")
 }
 ```
 
@@ -169,7 +169,7 @@ repositories {
 }
 
 dependencies {
-    implementation "cc.modlabs:box3d4j:git-042be58-1.0.6"
+    implementation "cc.modlabs:box3d4j:git-c49bcc6-1.0.6"
 }
 ```
 
@@ -187,7 +187,7 @@ dependencies {
     <dependency>
         <groupId>cc.modlabs</groupId>
         <artifactId>box3d4j</artifactId>
-        <version>git-042be58-1.0.6</version>
+        <version>git-c49bcc6-1.0.6</version>
     </dependency>
 </dependencies>
 ```
